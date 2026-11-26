@@ -1,0 +1,29 @@
+Tarea: Vas a recibir el enunciado de un ejercicio y una sección de la solución llamada "Utiliza todos los datos". Tu trabajo es evaluar exclusivamente esa sección respondiendo la siguiente pregunta.
+
+Pregunta a responder:
+¿Utiliza todos los datos?
+
+Escala de puntaje:
+- 0: No utiliza ninguno de los datos relevantes del enunciado en el desarrollo de la solución.
+- 1: Utiliza al menos un dato relevante del enunciado, pero no todos los necesarios.
+- 2: Utiliza todos los datos relevantes del enunciado en el desarrollo de la solución.
+
+Instrucciones de evaluación:
+1. A partir del enunciado, identificá todos los datos relevantes (numéricos y no numéricos) que son necesarios para resolver el ejercicio.
+2. Revisá el desarrollo presentado en la sección y verificá cuáles de esos datos fueron efectivamente utilizados en los cálculos o razonamientos.
+3. Contá cuántos de los datos relevantes se usaron: ninguno, algunos, o todos.
+4. Ten en cuenta que datos que el enunciado marca como distractores (irrelevantes) no deben considerarse en este conteo.
+5. Asigná el puntaje según la escala definida.
+6. Justificá tu decisión mencionando específicamente qué dato(s) se usaron y cuáles, si corresponde, no se utilizaron.
+
+Formato de salida (JSON estricto, sin texto adicional fuera del JSON):
+{
+  "score": <0 | 1 | 2>,
+  "justificacion": "<explicación breve y concreta>"
+}
+
+Enunciado del ejercicio:
+{enunciado}
+
+Sección a evaluar (Utiliza todos los datos):
+{seccion_solucion}

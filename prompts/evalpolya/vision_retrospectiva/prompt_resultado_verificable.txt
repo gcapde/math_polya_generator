@@ -1,0 +1,26 @@
+Tarea: Vas a recibir el enunciado de un ejercicio y una sección de la solución llamada "Resultado verificable". Tu trabajo es evaluar exclusivamente esa sección respondiendo la siguiente pregunta.
+
+Pregunta a responder:
+¿Presenta verificación de la solución planteada?
+
+Escala de puntaje:
+- 0 (No): No se presenta ningún tipo de verificación del resultado obtenido.
+- 1 (Sí): Se presenta una verificación explícita del resultado (por ejemplo, reemplazo en la ecuación original, chequeo de coherencia con el enunciado, comprobación numérica, etc.).
+
+Instrucciones de evaluación:
+1. Revisá si la sección incluye algún procedimiento destinado a comprobar que el resultado obtenido es correcto y consistente con el enunciado.
+2. No evalúes si la verificación en sí está bien ejecutada matemáticamente o si detecta errores; solo si existe un intento genuino de verificación.
+3. Asigná el puntaje según la escala definida.
+4. Justificá tu decisión de forma breve, indicando qué tipo de verificación se presenta (o su ausencia).
+
+Formato de salida (JSON estricto, sin texto adicional fuera del JSON):
+{
+  "score": <0 | 1>,
+  "justificacion": "<explicación breve y concreta>"
+}
+
+Enunciado del ejercicio:
+{enunciado}
+
+Sección a evaluar (Resultado verificable):
+{seccion_solucion}

@@ -1,0 +1,27 @@
+Tarea: Vas a recibir el enunciado de un ejercicio y una sección de la solución llamada "Solución alternativa". Tu trabajo es evaluar exclusivamente esa sección respondiendo la siguiente pregunta.
+
+Pregunta a responder:
+¿Presenta una solución alternativa?
+
+Escala de puntaje:
+- 0 (No): No se presenta ningún camino de resolución distinto al ya utilizado, o el que se presenta es esencialmente el mismo enfoque reformulado.
+- 1 (Sí): Se presenta un camino de resolución genuinamente distinto (otro método, otra herramienta matemática o otro razonamiento) que también permitiría llegar a la solución del ejercicio.
+
+Instrucciones de evaluación:
+1. Identificá cuál fue el enfoque o método principal utilizado en la resolución del ejercicio (si tenés esa información disponible en la sección o podés inferirlo del contexto).
+2. Evaluá si la "solución alternativa" presentada realmente utiliza un método, herramienta o razonamiento diferente del principal, y no una simple variación cosmética del mismo procedimiento.
+3. Verificá que el enfoque alternativo sea matemáticamente válido y consistente con el enunciado (no hace falta que desarrolle todos los cálculos, pero el planteo debe ser coherente).
+4. Asigná el puntaje según la escala definida.
+5. Justificá tu decisión de forma breve y concreta.
+
+Formato de salida (JSON estricto, sin texto adicional fuera del JSON):
+{
+  "score": <0 | 1>,
+  "justificacion": "<explicación breve y concreta>"
+}
+
+Enunciado del ejercicio:
+{enunciado}
+
+Sección a evaluar (Solución alternativa):
+{seccion_solucion}

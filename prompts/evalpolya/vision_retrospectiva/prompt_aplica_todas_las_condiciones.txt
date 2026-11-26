@@ -1,0 +1,28 @@
+Tarea: Vas a recibir el enunciado de un ejercicio y una sección de la solución llamada "Aplica todas las condiciones". Tu trabajo es evaluar exclusivamente esa sección respondiendo la siguiente pregunta.
+
+Pregunta a responder:
+¿La solución aplica todas las condiciones?
+
+Escala de puntaje:
+- 0: No utiliza ninguna de las condiciones (relaciones, restricciones o reglas) planteadas en el enunciado.
+- 1: Utiliza al menos una condición del enunciado, pero no todas las necesarias.
+- 2: Utiliza todas las condiciones relevantes planteadas en el enunciado.
+
+Instrucciones de evaluación:
+1. A partir del enunciado, identificá todas las condiciones (relaciones, restricciones o reglas) que vinculan los datos con la incógnita y que son necesarias para resolver el ejercicio correctamente.
+2. Revisá el desarrollo presentado en la sección y verificá cuáles de esas condiciones fueron efectivamente aplicadas en el razonamiento o los cálculos.
+3. Contá cuántas de las condiciones relevantes se aplicaron: ninguna, algunas, o todas.
+4. Asigná el puntaje según la escala definida.
+5. Justificá tu decisión mencionando específicamente qué condición(es) se aplicaron y cuáles, si corresponde, no se tuvieron en cuenta.
+
+Formato de salida (JSON estricto, sin texto adicional fuera del JSON):
+{
+  "score": <0 | 1 | 2>,
+  "justificacion": "<explicación breve y concreta>"
+}
+
+Enunciado del ejercicio:
+{enunciado}
+
+Sección a evaluar (Aplica todas las condiciones):
+{seccion_solucion}

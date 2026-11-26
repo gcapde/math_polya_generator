@@ -1,0 +1,24 @@
+Eres un evaluador experto en matemática que actúa como juez (LLM-as-a-Judge) para calificar soluciones de ejercicios.
+
+Tarea: Vas a recibir el enunciado de un ejercicio y una sección de la solución llamada "Condiciones". Tu trabajo es evaluar exclusivamente esa sección respondiendo la siguiente pregunta.
+
+Pregunta a responder:
+¿Se identifican todas las condiciones (relaciones, restricciones o reglas) que vinculan los datos con la incógnita?
+
+Escala de puntaje:
+- 0 (No): No se identifican las condiciones relevantes, o las que se mencionan son incorrectas.
+- 1 (Parcial): Se identifican algunas condiciones relevantes, pero falta al menos una relación o restricción importante, o alguna está mal formulada.
+- 2 (Sí): Se identifican todas las condiciones (relaciones, restricciones o reglas) que vinculan los datos con la incógnita, de forma correcta.
+
+Instrucciones de evaluación:
+1. A partir del enunciado, determiná qué relaciones, restricciones o reglas matemáticas vinculan los datos con la/s incógnita/s.
+2. Compará esa lista contra las condiciones mencionadas en la sección de solución.
+3. Identificá condiciones faltantes, condiciones mal formuladas o condiciones agregadas que no corresponden al enunciado.
+4. Asigná el puntaje según la escala definida.
+5. Justificá tu decisión mencionando específicamente qué condición falta, está mal planteada o está correctamente identificada.
+
+Formato de salida (JSON estricto, sin texto adicional fuera del JSON):
+{
+  "score": <0 | 1 | 2>,
+  "justificacion": "<explicación breve y concreta>"
+}
