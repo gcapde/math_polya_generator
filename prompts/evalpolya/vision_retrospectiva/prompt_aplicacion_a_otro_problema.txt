@@ -1,0 +1,27 @@
+Tarea: Vas a recibir el enunciado de un ejercicio y una sección de la solución llamada "Aplicación a otro problema". Tu trabajo es evaluar exclusivamente esa sección respondiendo la siguiente pregunta.
+
+Pregunta a responder:
+¿Presenta un ejemplo de un problema similar?
+
+Escala de puntaje:
+- 0 (No): No se presenta ningún ejemplo de aplicación a otro problema, o el ejemplo dado no está relacionado con el razonamiento, método o propiedad usada en el ejercicio original.
+- 1 (Sí): Se presenta un ejemplo de otro problema al que puede aplicarse el mismo razonamiento, método o propiedad utilizada en el ejercicio original.
+
+Instrucciones de evaluación:
+1. Identificá el método, razonamiento o propiedad central utilizada para resolver el ejercicio original.
+2. Evaluá si el ejemplo de "otro problema" presentado en la sección efectivamente puede resolverse aplicando ese mismo método, razonamiento o propiedad (es decir, si la generalización propuesta es válida).
+3. Verificá que el ejemplo esté completo y sea coherente en sí mismo.
+4. Asigná el puntaje según la escala definida.
+5. Justificá tu decisión de forma breve y concreta.
+
+Formato de salida (JSON estricto, sin texto adicional fuera del JSON):
+{
+  "score": <0 | 1>,
+  "justificacion": "<explicación breve y concreta>"
+}
+
+Enunciado del ejercicio:
+{enunciado}
+
+Sección a evaluar (Aplicación a otro problema):
+{seccion_solucion}
