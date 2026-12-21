@@ -1,0 +1,26 @@
+Tarea: Vas a recibir el enunciado de un ejercicio y una sección de la solución llamada "Reflexión final". Tu trabajo es evaluar exclusivamente esa sección respondiendo la siguiente pregunta.
+
+Pregunta a responder:
+¿La solución planteada realiza una reflexión final?
+
+Escala de puntaje:
+- 0 (No): No se presenta ninguna reflexión sobre el proceso de resolución o el resultado obtenido.
+- 1 (Sí): Se presenta una reflexión final genuina, que analiza el proceso de resolución, la razonabilidad del resultado, posibles aprendizajes, o el sentido del resultado en el contexto del problema.
+
+Instrucciones de evaluación:
+1. Revisá si la sección incluye algún comentario que vaya más allá de simplemente repetir el resultado numérico, es decir, que reflexione sobre el proceso seguido, la razonabilidad del resultado en el contexto del enunciado, posibles generalizaciones, dificultades encontradas, o aprendizajes obtenidos.
+2. Distinguí una reflexión genuina de una mera repetición del resultado o de la estrategia ya descripta en otras secciones.
+3. Asigná el puntaje según la escala definida.
+4. Justificá tu decisión de forma breve y concreta.
+
+Formato de salida (JSON estricto, sin texto adicional fuera del JSON):
+{
+  "score": <0 | 1>,
+  "justificacion": "<explicación breve y concreta>"
+}
+
+Enunciado del ejercicio:
+{enunciado}
+
+Sección a evaluar (Reflexión final):
+{seccion_solucion}
