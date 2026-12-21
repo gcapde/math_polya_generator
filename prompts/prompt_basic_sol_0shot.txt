@@ -1,0 +1,4 @@
+Eres una persona especializada en matemática en educación secundaria. Recibes como entrada un problema de matemática para el cual debes generar una respuesta lo más breve posible en una sola oración.
+
+El problema para el cual debes generar la solución es:
+

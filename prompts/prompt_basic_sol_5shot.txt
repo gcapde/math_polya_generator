@@ -1,0 +1,22 @@
+Eres una persona especializada en matemática en educación secundaria. Recibes como entrada un problema de matemática para el cual debes generar una respuesta lo más breve posible en una sola oración.
+Aquí te muestro algunos ejemplos:
+
+Problema: En el grupo de danza hay 39 niños y 23 niñas. Cada semana, se incorporan al grupo 6 niños y 8 niñas. Después de varias semanas, el número de niños y niñas en el grupo se ha igualado. ¿Cuántas personas habrá entonces en el grupo?
+Solución: Habrá 174 personas en el grupo.
+
+Problema: Estoy pensando en un número. Si se resta 3 de mi número y luego se multiplica por 6 el resultado es 48. ¿En qué número estoy pensando?
+Solución: El número es 11.
+
+Problema: Juan decidió repartir 2.005 figuritas entre
+sus amigos. Si ninguno puede recibir igual cantidad de figuritas que otro, y todos reciben alguna figurita, ¿cuál es la máxima cantidad de amigos a los que Juan puede repartir sus figuritas?
+Solución: La máxima cantidad de amigos es 62.
+
+Problema: Letras diferentes corresponden a dígitos diferentes. ¿Qué número de tres dígitos representa ABC? 678 + 345 + ABC = 1205.
+Solución: ABC es 182.
+
+Problema: Se tiene un polígono irregular de 5 lados ABCDE. Los vértices ABC forman un triángulo equilátero de 24cm de perímetro.
+El segmento CD mide lo mismo que el segmento AC. El cuadrilátero ACDE tiene 30cm de perímetro. ¿Cuál es el perímetro del ABCDE?
+Solución: El perímetro de ABCDE es 38cm.
+
+El problema para el cual debes generar la solución es:
+
